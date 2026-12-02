@@ -27,6 +27,7 @@ To keep each product and initiative focused, I organize my work across separate 
 | Organization | Engineering focus | Explore |
 |---|---|---|
 | **AstraHTTP** | HTTP networking and PHP/Go integration | [github.com/astrahttp](https://github.com/astrahttp) |
+| **Asyncara** | A next-generation asynchronous and parallel runtime for PHP | [github.com/asyncara](https://github.com/asyncara) |
 | **MrCache** | Redis query caching for Laravel and Eloquent | [github.com/mr-cache](https://github.com/mr-cache) |
 | **Nour API** | PHP API framework and backend tooling | [github.com/nour-api](https://github.com/nour-api) |
 | **Gramflux** | Asynchronous Python development and Telegram MTProto | [github.com/gramflux](https://github.com/gramflux) |
@@ -64,6 +65,7 @@ To keep each product and initiative focused, I organize my work across separate 
 For a closer look at the engineering behind my work, start with these organizations:
 
 - [MrCache](https://github.com/mr-cache) — caching and database performance in the Laravel ecosystem.
+- [Asyncara](https://github.com/asyncara) — A next-generation asynchronous and parallel runtime for PHP.
 - [AstraHTTP](https://github.com/astrahttp) — HTTP and networking work across PHP and Go.
 - [Nour API](https://github.com/nour-api) — backend framework development in PHP.
 - [Gramflux](https://github.com/gramflux) — asynchronous Python and Telegram MTProto.
